@@ -1,0 +1,17 @@
+# FITS Viewer - Python Abhängigkeiten
+# Installation: pip install -r requirements.txt
+
+# GUI Framework
+PyQt5>=5.15.0
+
+# Plotting und Visualisierung
+matplotlib>=3.5.0
+
+# Numerische Berechnungen
+numpy>=1.21.0
+
+# FITS Datei-Unterstützung
+astropy>=5.0.0
+
+# Optional: Für Entwicklung
+# pyinstaller>=5.0  # Für standalone .exe builds

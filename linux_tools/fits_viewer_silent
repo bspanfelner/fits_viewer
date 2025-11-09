@@ -1,0 +1,15 @@
+#!/bin/bash
+# FITS Viewer Launcher - Suppresst Qt Warnungen vollständig
+# Dieser Wrapper startet den FITS Viewer ohne jegliche Qt-Warnungen
+
+# Qt-spezifische Umgebungsvariablen setzen
+export QT_LOGGING_RULES="*.debug=false;qt.qpa.*=false"
+export QT_QPA_PLATFORM_PLUGIN_PATH=""
+export MPLBACKEND=Qt5Agg
+
+# Python Script mit gefilterter Ausgabe ausführen
+python3 "$(dirname "$0")/fits_viewer.py" "$@" 2> >(grep -v "QSocketNotifier" >&2)
+
+# Alternative: Alle stderr komplett unterdrücken (falls gewünscht)
+# Entkommentieren Sie die nächste Zeile und kommentieren Sie die obige aus:
+# python3 "$(dirname "$0")/fits_viewer.py" "$@" 2>/dev/null

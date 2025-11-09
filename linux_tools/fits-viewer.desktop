@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=FITS Viewer
+Comment=View and analyze FITS astronomical images
+Exec=/usr/local/bin/fits_viewer %F
+Icon=fits-viewer
+Terminal=false
+MimeType=application/fits;image/fits;
+Categories=Science;Astronomy;Graphics;Viewer;
+Keywords=FITS;astronomy;images;viewer;
+StartupNotify=true
